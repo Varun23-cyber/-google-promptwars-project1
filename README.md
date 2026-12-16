@@ -46,5 +46,5 @@ Without pre-shared entanglement, Holevo's bound restricts a single qubit to carr
 ```text
 1M1B_Quantum_Computing_Internship_Project/
 ├── <YOUR_NOTEBOOK_NAME>.ipynb   # Complete Qiskit v2 implementation & 2x2 histogram test bench
-├── README.md                     # Project documentation, math formulation, and references
-└── assets/                       # Circuit diagrams and simulation output plots (optional)
+└── README.md                     # Project documentation, math formulation, and references
+
