@@ -2,13 +2,13 @@
 
 [![Open In Colab](https://colab.research.google.com/github/Varun23-cyber/1M1B_Quantum_Computing_Internship_Project/blob/main/Superdense-Coding.ipynb)
 
-An end-to-end implementation and verification of the **Superdense Coding Protocol** using **Qiskit SDK v2** ('StatevectorSampler'). This project demonstrates how two parties (Alice and Bob) sharing an entangled Bell pair can transmit **two classical bits of information ('00', '01', '10', '11') by physically sending only a single qubit** [span_6](start_span)[span_6](end_span)[span_7](start_span)[span_7](end_span).
+An end-to-end implementation and verification of the **Superdense Coding Protocol** using **Qiskit SDK v2** ('StatevectorSampler'). This project demonstrates how two parties (Alice and Bob) sharing an entangled Bell pair can transmit **two classical bits of information ('00', '01', '10', '11') by physically sending only a single qubit** [span_6] (start_span) [span_6] (end_span)[span_7] (start_span) [span_7] (end_span).
 
 ---
 
 ## Quantum Mechanics & protocol Overview
 
-Without pre-shared entanglement, Holevo's bound restricts a single qubit to carrying at most 1 bit readable classical information [span_8](start_span)[span_8](end_span). Superdene coding bypasses this limit using three stages:
+Without pre-shared entanglement, Holevo's bound restricts a single qubit to carrying at most 1 bit readable classical information [span_8] (start_span)[span_8](end_span). Superdene coding bypasses this limit using three stages:
 
 1. **Entanglement Distribution ('create_bell_pair'):**
    Prepares the maximally entangled $\vert{}\phi^+\rangle$ Bell state between Alice ($q_0$) and Bob ($q_1$) using a Hadmard ($H$) gate followed by a Controlled-NOT ($CX$) gate [span_9](start_span)[span_9](end_span)[span_10](start_span)[span_10](end_span):
