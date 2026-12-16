@@ -29,7 +29,7 @@ Without pre-shared entanglement, Holevo's bound restricts a single qubit to carr
 
 ---
 
-##References & Acknowledgments 
+## References & Acknowledgments 
 
 **1. Qiskit Textbook — Superdense Coding (superdense-coding.ipynb):**  Reference for Bell-state encoding and decoding protocol design.   
 
@@ -45,6 +45,6 @@ Without pre-shared entanglement, Holevo's bound restricts a single qubit to carr
 
 ```text
 1M1B_Quantum_Computing_Internship_Project/
-├── <YOUR_NOTEBOOK_NAME>.ipynb   # Complete Qiskit v2 implementation & 2x2 histogram test bench
+├── Superdense Coding.ipynb   # Complete Qiskit v2 implementation & 2x2 histogram test bench
 └── README.md                     # Project documentation, math formulation, and references
 
