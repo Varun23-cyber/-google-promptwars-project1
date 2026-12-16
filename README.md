@@ -29,6 +29,18 @@ Without pre-shared entanglement, Holevo's bound restricts a single qubit to carr
 
 ---
 
+##References & Acknowledgments 
+
+**1. Qiskit Textbook — Superdense Coding (superdense-coding.ipynb):**  Reference for Bell-state encoding and decoding protocol design.   
+
+**2. IBM Quantum Documentation & Tutorials:**  Reference for Qiskit SDK v2.x QuantumCircuit, StatevectorSampler, and plot_histogram APIs.
+
+**3. Bennett, C. H., & Wiesner, S. J. (1992):** Communication via one- and two-particle operators on Einstein-Podolsky-Rosen states, Physical Review Letters, 69(20), 2881–2884.
+
+**4. AI Tool Acknowledgment:** Google Gemini was consulted for project planning, debugging Qiskit v2 StatevectorSampler and Matplotlib syntax, and structuring documentation. All source code, input validation logic, simulations, and outputs were written and executed independently by the author.
+
+---
+
 ## Repository Structure
 
 ```text
