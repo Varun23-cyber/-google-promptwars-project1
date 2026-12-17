@@ -1,6 +1,6 @@
 # Superdense Coding Protocol — Quantum Computing Internship Project
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Varun23-cyber/1M1B_Quantum_Computing_Internship_Project/blob/main/Superdense-Coding.ipynb.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Varun23-cyber/1M1B_Quantum_Computing_Internship_Project/blob/main/Superdense-Coding.ipynb)
 
 An end-to-end implementation and verification of the **Superdense Coding Protocol** using **Qiskit SDK v2** (`StatevectorSampler`). This project demonstrates how two parties (Alice and Bob) sharing an entangled Bell pair can transmit **two classical bits of information (`00`, `01`, `10`, `11`) by physically sending only a single qubit**[cite: 14, 15].
 
