@@ -2,20 +2,20 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Varun23-cyber/1M1B_Quantum_Computing_Internship_Project/blob/main/1M1B_Internship_project.ipynb)
 
-An end-to-end implementation and verification of the **Superdense Coding Protocol** using **Qiskit SDK v2** (`StatevectorSampler`). This project demonstrates how two parties (Alice and Bob) sharing an entangled Bell pair can transmit **two classical bits of information (`00`, `01`, `10`, `11`) by physically sending only a single qubit**[cite: 14, 15].
+An end-to-end implementation and verification of the **Superdense Coding Protocol** using **Qiskit SDK v2** (`StatevectorSampler`). This project demonstrates how two parties (Alice and Bob) sharing an entangled Bell pair can transmit **two classical bits of information (`00`, `01`, `10`, `11`) by physically sending only a single qubit**.
 
 ---
 
 ## Quantum Mechanics & Protocol Overview
 
-Without pre-shared entanglement, Holevo's bound restricts a single qubit to carrying at most 1 bit of readable classical information[cite: 40]. Superdense coding bypasses this limit using three stages:
+Without pre-shared entanglement, Holevo's bound restricts a single qubit to carrying at most 1 bit of readable classical information. Superdense coding bypasses this limit using three stages:
 
 1. **Entanglement Distribution (`create_bell_pair`):**
-   Prepares the maximally entangled $\vert{}\Phi^+\rangle$ Bell state between Alice ($q_0$) and Bob ($q_1$) using a Hadamard ($H$) gate followed by a Controlled-NOT ($CX$) gate[cite: 14, 42]:
+   Prepares the maximally entangled $\vert{}\Phi^+\rangle$ Bell state between Alice ($q_0$) and Bob ($q_1$) using a Hadamard ($H$) gate followed by a Controlled-NOT ($CX$) gate:
    $$\vert{}\Phi^+\rangle = \frac{1}{\sqrt{2}}(\vert{}00\rangle + \vert{}11\rangle)$$
 
 2. **Local Pauli Encoding (`encode_message`):**
-   Alice applies local single-qubit gates exclusively to her qubit ($q_0$) to map her 2-bit classical message onto one of four orthogonal Bell states (aligned with Qiskit's little-endian $\vert{}q_1 q_0\rangle$ ordering)[cite: 40, 41, 182]:
+   Alice applies local single-qubit gates exclusively to her qubit ($q_0$) to map her 2-bit classical message onto one of four orthogonal Bell states (aligned with Qiskit's little-endian $\vert{}q_1 q_0\rangle$ ordering):
 
    | Classical Message | Gate Applied to Alice's Qubit ($q_0$) | Resulting Entangled Bell State | Bob's Decoded Output (1,024 Shots) |
    | :---: | :---: | :---: | :---: |
@@ -25,7 +25,7 @@ Without pre-shared entanglement, Holevo's bound restricts a single qubit to carr
    | **`11`** | $X$ followed by $Z$ | $\Vert{}\Psi^-\rangle = \frac{1}{\sqrt{2}}(\Vert{}01\rangle - \Vert{}10\rangle)$ | **`{'11': 1024}` (100%)** |
 
 3. **Bell-Basis Decoding (`decode_message`):**
-   Upon receiving Alice's qubit, Bob applies $CX(0, 1)$ followed by $H(0)$ and measures both qubits in the computational basis to deterministically recover both classical bits[cite: 15, 182].
+   Upon receiving Alice's qubit, Bob applies $CX(0, 1)$ followed by $H(0)$ and measures both qubits in the computational basis to deterministically recover both classical bits.
 
 ---
 
